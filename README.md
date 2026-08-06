@@ -1,6 +1,6 @@
 <div align="center">
 
-# ndm-cli
+# NDM cli
 
 ### Node dependency monitoring, made simple.
 
@@ -13,7 +13,7 @@
 
 ## About
 
-**ndm-cli** is building a CLI tool to help you understand Node.js packages at runtime.  
+We are building a CLI tool to help you understand Node.js packages at runtime.  
 The tool runs package analysis in a sandboxed server environment to improve dependency visibility and upgrade confidence.
 
 ## Project status
@@ -29,6 +29,6 @@ The tool runs package analysis in a sandboxed server environment to improve depe
 - ✅ Automation for safer package updates
 
 ## Contributing
-
+(not possible yet)
 We welcome issues, ideas, and pull requests.  
 If you spot something that can be improved, we'd love your help.
