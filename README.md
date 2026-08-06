@@ -13,13 +13,19 @@
 
 ## About
 
-**ndm-cli** is focused on helping developers keep Node.js dependencies healthy and up to date.  
-We build practical tooling around dependency visibility, maintenance, and confidence in upgrades.
+**ndm-cli** is building a CLI tool to help you understand Node.js packages at runtime.  
+The tool runs package analysis in a sandboxed server environment to improve dependency visibility and upgrade confidence.
+
+## Project status
+
+> 🚧 **Early development:** The CLI is not released yet and is still in active development.  
+> A public release is planned once core functionality is complete.
 
 ## What you'll find here
 
 - 🔎 Dependency monitoring workflows
 - ⚙️ CLI-first developer tooling
+- 🧪 Runtime package analysis in a sandboxed server environment
 - ✅ Automation for safer package updates
 
 ## Get started
