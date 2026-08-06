@@ -28,12 +28,6 @@ The tool runs package analysis in a sandboxed server environment to improve depe
 - 🧪 Runtime package analysis in a sandboxed server environment
 - ✅ Automation for safer package updates
 
-## Get started
-
-1. Explore our repositories: https://github.com/ndm-cli
-2. Pick a project and read its setup guide
-3. Open an issue or contribution when you have ideas
-
 ## Contributing
 
 We welcome issues, ideas, and pull requests.  
