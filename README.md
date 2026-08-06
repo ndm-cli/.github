@@ -1,0 +1,2 @@
+# .github
+Node dependency monitor
