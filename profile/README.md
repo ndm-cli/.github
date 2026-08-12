@@ -1,6 +1,6 @@
 <div align="center">
 
-# NDM cli
+![NDM tiel](NDM_titel.png)
 
 ### Node dependency monitoring, made simple.
 
