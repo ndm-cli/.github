@@ -5,7 +5,8 @@
 ### Node dependency monitoring, made simple.
 
 [![Open Source](https://img.shields.io/badge/Open%20Source-Yes-22c55e?style=for-the-badge)](https://github.com/ndm-cli)
-[![Organization](https://img.shields.io/badge/GitHub-ndm--cli-111827?style=for-the-badge&logo=github)](https://github.com/ndm-cli)
+[![Organization](https://img.shields.io/badge/GitHub-ndm--cli-111827?style=for-the-badge&logo=github)](https://github.com/ndm-cli)  
+[![NDM Badge](https://custom-icon-badges.demolab.com/badge/Node_Dependency_Monitor-NDM?style=for-the-badge&logo=ndm&label=NDM&labelColor=white&color=gray)](https://github.com/ndm-cli) <!-- TODO: Update to real domain -->
 
 </div>
 
