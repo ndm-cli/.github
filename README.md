@@ -1,13 +1,15 @@
 <div align="center">
 
-# NDM cli
+<img width="3360" height="1504" alt="NDM_titel" src="https://github.com/user-attachments/assets/15767f1a-6a2c-4b7a-b5cf-bacb08e805e0" />
 
 ### Node dependency monitoring, made simple.
 
 [![Open Source](https://img.shields.io/badge/Open%20Source-Yes-22c55e?style=for-the-badge)](https://github.com/ndm-cli)
 [![Organization](https://img.shields.io/badge/GitHub-ndm--cli-111827?style=for-the-badge&logo=github)](https://github.com/ndm-cli)
+![NDM Badge](https://custom-icon-badges.demolab.com/badge/Node_Dependency_Monitor-NDM?style=for-the-badge&logo=ndm&label=NDM&labelColor=white&color=gray)
 
 </div>
+
 
 ---
 
