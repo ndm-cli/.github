@@ -17,10 +17,15 @@
 We are building a CLI tool to help you understand Node.js packages at runtime.  
 The tool runs package analysis in a sandboxed server environment to improve dependency visibility and upgrade confidence.
 
+[Webpage](https://ndm-cli.dev)
+
+[Docs](https://docs.ndm-cli.dev)
+
 ## Project status
 
 > 🚧 **Early development:** The CLI is not released yet and is still in active development.  
 > A public release is planned once core functionality is complete.
+
 
 ## What you'll find here
 
