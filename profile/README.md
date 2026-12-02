@@ -26,10 +26,10 @@ The tool runs package analysis in a sandboxed server environment to improve depe
 
 > [!IMPORTANT]
 > **Version 1 released!**  
-> The first version of the CLI and backend just git released!  
+> The first version of the CLI and backend just got released!  
 > View the repos:  
-> - CLI: <https://github.com/ndm-cli/ndm>  
-> - Backend: <https://github.com/ndm-cli/ndm-backend>
+> * CLI: <https://github.com/ndm-cli/ndm>  
+> * Backend: <https://github.com/ndm-cli/ndm-backend>
 
 ## Installation
 Install the CLI tool with
